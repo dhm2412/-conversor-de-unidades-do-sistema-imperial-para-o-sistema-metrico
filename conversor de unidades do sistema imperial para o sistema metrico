@@ -6,6 +6,13 @@ print("3 - metros para jarda (yard)")
 print("4 - quilômetros para milha (mile)")
 print("5 - quilogramas para libra (pound)")
 print("6 - gramas para onça (ounce)")
+print("7 - quilogramas para stone (stone)")
+print("8 - mililitros para fluid ounce (fl oz)")
+print("9 - litros para galão (gallon)")
+print("10 - litros para pint (pint)")
+print("11 - metros quadrados para pés quadrados (square foot)")
+print("12 - hectares para acres (acre)")
+print("13 - celsius para fahrenheit")
 
 opcao = int(input("digite a opcão desejada "))
 if opcao == 1:
@@ -24,7 +31,7 @@ elif opcao == 3:
   print("a medida em jardas (yard) é ", jardas)
 
 elif opcao == 4:
-  quilometros = float(input("Digite a medida em metros: "))
+  quilometros = float(input("Digite a medida em quilometros: "))
   milhas = quilometros * 0.621371
   print("a medida em milhas (mile) é ", milhas)
 
@@ -37,6 +44,41 @@ elif opcao == 6:
   gramas = float(input("Digite a medida em gramas: "))
   oncas = gramas * 0.035274
   print("a medida em onças (ounce) é ", oncas)
+
+elif opcao == 7:
+  quilogramas = float(input("Digite a medida em quilogramas: "))
+  stones = quilogramas * 0.157473
+  print("a medida em stones é ", stones)
+
+elif opcao == 8:
+ mililitros = float(input("Digite a medida em mililitros: "))
+ fluid_ounces = mililitros * 0.033814
+ print("a medida em fluid ounces é ", fluid_ounces)
+
+elif opcao == 9:
+  litros = float(input("Digite a medida em litros: "))
+  galoes = litros * 0.264172
+  print("a medida em galões (gallon) é ", galoes)
+
+elif opcao == 10:
+ litros = float(input("Digite a medida em litros: "))
+ pints = litros * 2.11338
+ print("a medida em pints é ", pints)
+
+elif opcao == 11:
+  metros2 = float(input("Digite a medida em metros quadrados: "))
+  square_feet = metros2 * 10.7639
+  print("a medida em pés quadrados (square foot) é ", square_feet)
+
+elif opcao == 12:
+  hectares = float(input("Digite a medida em hectares: "))
+  acres = hectares * 2.47105
+  print("a medida em acres é ", acres)
+
+elif opcao == 13:
+  celsius = float(input("Digite a temperatura em celsius: "))
+  fahrenheit = (celsius * 9/5) + 32
+  print("a temperatura em fahrenheit é ", fahrenheit)
 
 else:
    print("opcão inválida")
