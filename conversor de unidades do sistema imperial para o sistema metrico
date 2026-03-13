@@ -1,0 +1,42 @@
+#conversor de unidades do sistema imperial para o sistema metrico
+print("Qual unidade você deseja converter?")
+print("1 - polegadas (inch) para centímetros")
+print("2 - pés (foot) para metros")
+print("3 - jarda (yard) para metros")
+print("4 - milha (mile) para quilômetros")
+print("5 - libra (pound) para quilogramas")
+print("6 - onça (ounce) para gramas")
+
+opcao = int(input("digite a opcão desejada "))
+if opcao == 1:
+  polegadas = float(input("Digite a medida em polegadas (inch): "))
+  centimetros = polegadas * 2.54
+  print("a medida em centímetros é ", centimetros)
+
+elif opcao == 2:
+ pes = float(input("Digite a medida em pés (foot): "))
+ metros = pes * 0.3048
+ print("a medida em metros é ", metros)
+
+elif opcao == 3:
+ jarda = float(input("Digite a medida em jarda (yard): "))
+ metros = jarda * 0.9144
+ print("a medida em metros é ", metros)
+
+elif opcao == 4:
+ milhas = float(input("Digite a medida em milhas (mile): "))
+ quilometros = milhas * 1.6093
+ print("a medida em quilômetros é ", quilometros)
+
+elif opcao == 5:
+ libras = float(input("Digite a medida em libras (pound): "))
+ quilogramas = libras * 0.453592
+ print("a medida em quilogramas é ", quilogramas)
+
+elif opcao == 6:
+  oncas = float(input("Digite a medida em onças (ounce): "))
+  gramas = oncas * 28.3495
+  print("a medida em gramas é ", gramas)
+
+else:
+   print("opcão inválida")
