@@ -1,48 +1,42 @@
 #conversor de unidades do sistema imperial para o sistema metrico
 print("Qual unidade você deseja converter?")
-print("1 - polegadas (inch) para centímetros")
-print("2 - pés (foot) para metros")
-print("3 - jarda (yard) para metros")
-print("4 - milha (mile) para quilômetros")
-print("5 - libra (pound) para quilogramas")
-print("6 - onça (ounce) para gramas")
-print("7 - tonelada (ton) para quilogramas")
+print("1 - centímetros para polegadas (inch)")
+print("2 - metros para pés (foot)  ")
+print("3 - metros para jarda (yard)")
+print("4 - quilômetros para milha (mile)")
+print("5 - quilogramas para libra (pound)")
+print("6 - gramas para onça (ounce)")
 
 opcao = int(input("digite a opcão desejada "))
 if opcao == 1:
-  polegadas = float(input("Digite a medida em polegadas (inch): "))
-  centimetros = polegadas * 2.54
-  print("a medida em centímetros é ", centimetros)
+  centimetros = float(input("Digite a medida em centímetros: "))
+  polegadas = centimetros * 0.393701
+  print("a medida em polegadas (inch) é ", polegadas)
 
 elif opcao == 2:
- pes = float(input("Digite a medida em pés (foot): "))
- metros = pes * 0.3048
- print("a medida em metros é ", metros)
+ metros = float(input("Digite a medida em metros: "))
+ pes = metros * 3.28084
+ print("a medida em pés (foot) é ", pes)
 
 elif opcao == 3:
- jarda = float(input("Digite a medida em jarda (yard): "))
- metros = jarda * 0.9144
- print("a medida em metros é ", metros)
+  metros = float(input("Digite a medida em metros: "))
+  jardas = metros * 1.09361
+  print("a medida em jardas (yard) é ", jardas)
 
 elif opcao == 4:
- milhas = float(input("Digite a medida em milhas (mile): "))
- quilometros = milhas * 1.6093
- print("a medida em quilômetros é ", quilometros)
+  quilometros = float(input("Digite a medida em metros: "))
+  milhas = quilometros * 0.621371
+  print("a medida em milhas (mile) é ", milhas)
 
 elif opcao == 5:
- libras = float(input("Digite a medida em libras (pound): "))
- quilogramas = libras * 0.453592
- print("a medida em quilogramas é ", quilogramas)
+ quilogramas = float(input("Digite a medida em quilogramas: "))
+ libras = quilogramas * 2.20462
+ print("a medida em libras (pound) é ", libras)
 
 elif opcao == 6:
-  oncas = float(input("Digite a medida em onças (ounce): "))
-  gramas = oncas * 28.3495
-  print("a medida em gramas é ", gramas)
-
-elif opcao == 7:
-  toneladas = float(input("Digite a medida em toneladas (ton): "))
-  quilogramas = toneladas * 907.185
-  print("a medida em quilogramas é ", quilogramas)
+  gramas = float(input("Digite a medida em gramas: "))
+  oncas = gramas * 0.035274
+  print("a medida em onças (ounce) é ", oncas)
 
 else:
    print("opcão inválida")
