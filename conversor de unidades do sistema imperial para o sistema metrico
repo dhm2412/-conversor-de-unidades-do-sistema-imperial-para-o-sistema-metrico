@@ -6,6 +6,7 @@ print("3 - jarda (yard) para metros")
 print("4 - milha (mile) para quilômetros")
 print("5 - libra (pound) para quilogramas")
 print("6 - onça (ounce) para gramas")
+print("7 - tonelada (ton) para quilogramas")
 
 opcao = int(input("digite a opcão desejada "))
 if opcao == 1:
@@ -37,6 +38,11 @@ elif opcao == 6:
   oncas = float(input("Digite a medida em onças (ounce): "))
   gramas = oncas * 28.3495
   print("a medida em gramas é ", gramas)
+
+elif opcao == 7:
+  toneladas = float(input("Digite a medida em toneladas (ton): "))
+  quilogramas = toneladas * 907.185
+  print("a medida em quilogramas é ", quilogramas)
 
 else:
    print("opcão inválida")
